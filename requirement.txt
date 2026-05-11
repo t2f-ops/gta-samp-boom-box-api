@@ -1,1 +1,3 @@
 luarocks install pegasus
+yt-dlp_linux
+ffmpeg
